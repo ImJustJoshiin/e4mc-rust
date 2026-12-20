@@ -1,0 +1,10 @@
+e4mc for Horizon
+
+- A port of e4mc by skyevg (https://github.com/vgskye/e4mc-minecraft-architectury),
+  MIT: see LICENSE. icon.png is e4mc's icon, under the same license. This port's own code is
+  released under the same MIT license.
+- The header-protection packet split in src/quic_crypto.rs and the Retry integrity check in
+  src/tls13.rs are adapted from quinn-proto (https://github.com/quinn-rs/quinn),
+  Copyright (c) 2018 The quinn Developers, MIT OR Apache-2.0: see LICENSE-quinn-MIT.txt.
+- Dependencies (quinn, RustCrypto, rustls-webpki, webpki-roots, tokio, serde...) are compiled
+  from crates.io under their own licenses, listed with each crate.

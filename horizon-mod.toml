@@ -1,0 +1,17 @@
+id = "e4mc"
+name = "e4mc"
+version = "6.2.3"
+description = "Open a LAN world to anyone, anywhere: Open to LAN gives you a public e4mc.link address that any Minecraft client can join. Port of e4mc by skyevg."
+authors = ["skyevg (original e4mc)", "Horizon port"]
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+license = "MIT"
+license_url = "https://github.com/vgskye/e4mc-minecraft-architectury/blob/main/LICENSE"
+credits = "e4mc by skyevg; relays run by e4mc.link. Ported to Horizon's mod API."
+ported_from = { id = "e4mc", version = "6.2.3+modern", license = "MIT", url = "https://github.com/vgskye/e4mc-minecraft-architectury" }
+
+[native]
+game = "26.3"
+horizon = "c666da0ce8ba97d5542e9d321d40f9df10455e29"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
