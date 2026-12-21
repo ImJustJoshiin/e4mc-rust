@@ -1,0 +1,6 @@
+{
+  "e4mc.auto_share": "Share LAN worlds with e4mc",
+  "e4mc.auto_share.tooltip": "When you Open to LAN, get a public e4mc.link address anyone can join. /e4mc stop closes it.",
+  "e4mc.hide_domain": "Hide address in chat",
+  "e4mc.hide_domain.tooltip": "Show [hidden] instead of the address, for streaming. Clicking it still copies the address."
+}
