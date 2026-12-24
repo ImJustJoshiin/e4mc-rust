@@ -27,7 +27,7 @@ anyone can join, from any Minecraft client (vanilla, Fabric, Horizon...).
 ## Install
 
 This is a native (Rust source) mod: the Horizon launcher compiles it on your machine.
-It is pinned to Horizon build `c666da0c` (Minecraft 26.3, 19 Dec 2026).
+It is pinned to Horizon build `4d72ee15` (Minecraft 26.4.1, 23 Dec 2026).
 
     horizon-launcher native-lock e4mc
     horizon-launcher native-build e4mc --trust-native-code
