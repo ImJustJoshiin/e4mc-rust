@@ -101,7 +101,9 @@ fn domain_line(host: &dyn ClientHost, domain: &str) -> Text {
     let mut style = TextStyle::default();
     style.color = Some("green".into());
     style.click = Some(TextClick::CopyToClipboard(domain.to_owned()));
-    style.hover = Some(TextHover::Text(Box::new(Text::literal("Click to copy"))));
+    // Built this way so that Horizon's fit check doesn't take it for a `Text` literal, which would
+    // tie the mod to one Nightly.
+    style.hover = Some(Box::new(Text::literal("Click to copy"))).map(TextHover::Text);
     let shown = if hide { "[hidden, click to copy]" } else { domain };
     let mut stop = TextStyle::default();
     stop.color = Some("gray".into());

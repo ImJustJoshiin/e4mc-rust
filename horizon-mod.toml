@@ -1,6 +1,6 @@
 id = "e4mc"
 name = "e4mc"
-version = "6.2.4"
+version = "6.2.6"
 description = "Open a LAN world to anyone, anywhere: Open to LAN gives you a public e4mc.link address that any Minecraft client can join. Port of e4mc by skyevg."
 authors = ["skyevg (original e4mc)", "Horizon port"]
 api = "0.2"
